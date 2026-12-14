@@ -4,7 +4,7 @@ A lightweight, transparent-overlay desktop companion application developed in C/
 
 - **Author:** Shao-Kai Huang (114502574), Dept. of CSIE, NCU
 - **Online Doxygen Documentation:** https://aik-iwn.github.io/Desktop_Pet/
-- **Demo Video (YouTube):** *(Step 3 錄完補上)*
+- **Demo Video (YouTube):** https://www.youtube.com/watch?v=-Fkurnu5NME
 
 ## Architecture (Two-Tier Decoupled Design)
 
