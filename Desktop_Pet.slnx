@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Desktop_Pet/Desktop_Pet.vcxproj" Id="619ea346-89b2-48ae-a2e7-d60d9079854b" />
+</Solution>

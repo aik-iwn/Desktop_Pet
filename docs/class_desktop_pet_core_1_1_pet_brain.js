@@ -1,0 +1,25 @@
+var class_desktop_pet_core_1_1_pet_brain =
+[
+    [ "PetBrain", "class_desktop_pet_core_1_1_pet_brain.html#a861e9311143bf18b738b028ef18af711", null ],
+    [ "activateMega", "class_desktop_pet_core_1_1_pet_brain.html#ae0f0e27beb51462aadcc7672549cc105", null ],
+    [ "addExp", "class_desktop_pet_core_1_1_pet_brain.html#a2f3d091574b67c28b90fcbadfd5d4059", null ],
+    [ "cancelMega", "class_desktop_pet_core_1_1_pet_brain.html#a7bafbc777060e55ed1128648823fb0f0", null ],
+    [ "canFly", "class_desktop_pet_core_1_1_pet_brain.html#ae92fc4a0e4a9386b4917101f8bdb83a2", null ],
+    [ "canMegaEvolve", "class_desktop_pet_core_1_1_pet_brain.html#a1e1383963d1b73a90d53c2af5a8a9576", null ],
+    [ "getAnimInterval", "class_desktop_pet_core_1_1_pet_brain.html#ac06727ddb8beb61950a30d6adadded52", null ],
+    [ "getExp", "class_desktop_pet_core_1_1_pet_brain.html#a2c077de70e504967064ded54ea2d94de", null ],
+    [ "getMegaForm", "class_desktop_pet_core_1_1_pet_brain.html#a2076f0464965922ecaca3db08805c921", null ],
+    [ "getMegaRemaining", "class_desktop_pet_core_1_1_pet_brain.html#a41668befa134e1409dc3d39927d65a92", null ],
+    [ "getMoveSpeed", "class_desktop_pet_core_1_1_pet_brain.html#a868e441b0e4d01f201ae661e1c5f6d2d", null ],
+    [ "getStage", "class_desktop_pet_core_1_1_pet_brain.html#ac880e67fe81ed3df659e57fe7e0e71bb", null ],
+    [ "getStageName", "class_desktop_pet_core_1_1_pet_brain.html#ab6304541da3d2194beaa1ca8fe633f4f", null ],
+    [ "getState", "class_desktop_pet_core_1_1_pet_brain.html#aff64bb86c2881d6342e391ed487a0d7d", null ],
+    [ "getStateName", "class_desktop_pet_core_1_1_pet_brain.html#a63168570f9a15044a741080f8b675b0f", null ],
+    [ "isJustEvolved", "class_desktop_pet_core_1_1_pet_brain.html#af47cb3a3fcef16af8833b2631e6f562b", null ],
+    [ "isMegaBursting", "class_desktop_pet_core_1_1_pet_brain.html#a0e77c22fd641d3841766a5a2a84b5015", null ],
+    [ "isPluggedInBoost", "class_desktop_pet_core_1_1_pet_brain.html#a43db303d41c39c8b6c53f585aee6b8bc", null ],
+    [ "setExp", "class_desktop_pet_core_1_1_pet_brain.html#a5246fc17ff5ea29475ec16c8d82b3192", null ],
+    [ "triggerEating", "class_desktop_pet_core_1_1_pet_brain.html#a2b9ec2ca1984ddaf5506c7464c8ca5d3", null ],
+    [ "triggerPetted", "class_desktop_pet_core_1_1_pet_brain.html#a7169bc87fcb698a0a3c78e36eb264aad", null ],
+    [ "update", "class_desktop_pet_core_1_1_pet_brain.html#a1ea94b7ceb687693d604481a0b92a050", null ]
+];
